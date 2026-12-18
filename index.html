@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Bright Future Academy</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <h2>Register New Student</h2>
+
+            <form id="studentForm">
+                <label>Student Name</label>
+                <input type="text" id="name" placeholder="Enter student name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+                <label>Course</label>
+                <select id="course" required>
+                    <option value="">Select Course</option>
+                    <option value="HTML & CSS">HTML & CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                </select>
+
+                <button type="submit" id="submitBtn">Add Student</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="table-section">
+            <h2>Student Details</h2>
+            <p>Student details are saved  in Supabase Database.</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Course</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable">
+                        <tr>
+                            <td colspan="6">Loading students...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
